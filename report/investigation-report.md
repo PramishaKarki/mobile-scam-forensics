@@ -30,6 +30,12 @@ The files were downloaded using PowerShell and hashed using `Get-FileHash` with 
 
 Hashes provide a means of detecting changes to the downloaded files. They do not independently authenticate the original messages or the publisher's extraction process.
 
+### Cross-Platform Integrity Verification
+
+The SHA-256 hashes were initially calculated in Windows PowerShell using `Get-FileHash`. The same evidence files were subsequently examined in Windows Subsystem for Linux (WSL) using `sha256sum`.
+
+All three SHA-256 values matched across both environments. This confirmed that the examined files had identical contents during the two integrity checks.
+
 ## 3. Examination Methodology
 
 The examination followed these procedures:
